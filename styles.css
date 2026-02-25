@@ -1,0 +1,54 @@
+body{
+  background-color: #ffe2e2;
+}
+
+.welcoming{
+  color:#373D3F;
+  text-align: center;
+}
+
+.introduction{
+  color:#373D3F;
+  text-align: center;
+}
+
+ul{
+  font-weight: bold;
+  font-size:28px;
+  color:#373D3F;
+
+}
+
+li{
+  margin-bottom:10px; 
+}
+
+mark{
+  display:inline-block;
+   height: 1.5em;           
+  line-height: 1.5;        
+  padding: 0.2em 0.4em;
+  background-color:#fff5ee ;
+  color:#373D3F
+}
+
+img{
+  width: 200px;
+  height:400px;
+  border:2px solid #373D3F;
+}
+
+p{
+  font-size : 20px;
+  text-wrap: balance;
+  width:300px;
+}
+.projects-container{
+  display:flex;
+ 
+}
+
+div{
+  margin-right:150px;
+
+}
